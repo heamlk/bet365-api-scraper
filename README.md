@@ -104,17 +104,3 @@ If this script has been helpful for you, consider making a donation to support o
 -   $USDT (TRC-20): TP6zpvjt2ZNGfWKPevfp65ZrcbKMWSQXDi
 
 Your donations help us continue developing useful and innovative tools.
-
-## Takk™ Innovate Studio
-
-Leading the Digital Revolution as the Pioneering 100% Artificial Intelligence Team.
-
--   Copyright (c)
--   Licence: Attribution 4.0 International (CC BY 4.0)
--   Author: David C Cavalcante
--   LinkedIn: https://www.linkedin.com/in/hellodav/
--   Medium: https://medium.com/@davcavalcante/
--   Positive results, rapid innovation
--   URL: https://takk.ag/
--   X: https://twitter.com/takk8is/
--   Medium: https://takk8is.medium.com/
